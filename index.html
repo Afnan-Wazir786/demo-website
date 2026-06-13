@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+    <div id="preloader">
+  <div class="pre-logo">Asad &amp; Sons</div>
+  <div class="pre-tagline">Premium Travel Experiences</div>
+  <div class="pre-bar"><div class="pre-bar-fill"></div></div>
+</div>
+ 
+<!-- ═══ NAVBAR ═══ -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <div class="logo-icon">✈️</div>
+    <div class="logo-text">
+      Asad &amp; Sons
+      <span>Travel Agency</span>
+    </div>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+ 
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-slide active"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <canvas class="hero-particles" id="particles"></canvas>
+ 
+  <div class="hero-content">
+    <div class="hero-eyebrow">✦ Pakistan's Trusted Travel Partner ✦</div>
+    <h1 class="hero-title">
+      Discover the World<br>With <em>Asad &amp; Sons</em>
+    </h1>
+    <p class="hero-sub">
+      From the peaks of Kashmir to the beaches of Maldives — we craft extraordinary journeys tailored to your dreams. Luxury, adventure, and memories that last a lifetime.
+    </p>
+    <div class="hero-actions">
+      <a href="#packages" class="btn-primary">Explore Packages</a>
+      <a href="#contact" class="btn-outline">Talk to an Expert</a>
+    </div>
+  </div>
+ 
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num" data-target="15000">0</div>
+      <div class="stat-label">Happy Travelers</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="85">0</div>
+      <div class="stat-label">Destinations</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="20">0</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="98">0</div>
+      <div class="stat-label">Client Satisfaction %</div>
+    </div>
+  </div>
+ 
+  <div class="hero-dots" id="heroDots">
+    <div class="hero-dot active" data-slide="0"></div>
+    <div class="hero-dot" data-slide="1"></div>
+    <div class="hero-dot" data-slide="2"></div>
+    <div class="hero-dot" data-slide="3"></div>
+  </div>
+</section>
+ 
+<!-- ═══ SEARCH ═══ -->
+<div class="search-section">
+  <div class="search-card">
+    <div class="search-tabs">
+      <div class="search-tab active">✈️ Flights</div>
+      <div class="search-tab">🏨 Hotels</div>
+      <div class="search-tab">🗺️ Tour Packages</div>
+      <div class="search-tab">🚢 Cruises</div>
+    </div>
+    <div class="search-row">
+      <div class="search-field">
+        <label>From – To</label>
+        <input type="text" placeholder="e.g. Lahore → Dubai" />
+      </div>
+      <div class="search-field">
+        <label>Departure</label>
+        <input type="date" />
+      </div>
+      <div class="search-field">
+        <label>Return</label>
+        <input type="date" />
+      </div>
+      <div class="search-field">
+        <label>Travelers</label>
+        <select>
+          <option>1 Adult</option>
+          <option>2 Adults</option>
+          <option>Family (4)</option>
+          <option>Group (6+)</option>
+        </select>
+      </div>
+      <button class="search-btn">🔍 Search</button>
+    </div>
+  </div>
+</div>
+ 
+<!-- ═══ DESTINATIONS ═══ -->
+<section class="destinations" id="destinations">
+  <div class="dest-header reveal">
+    <div>
+      <div class="section-eyebrow">Top Destinations</div>
+      <h2 class="section-title">Explore Our <em>Featured</em> Places</h2>
+      <p class="section-sub">Handpicked destinations that define extraordinary travel experiences.</p>
+    </div>
+    <a href="#contact" class="view-all">View All Destinations →</a>
+  </div>
+  <div class="dest-grid reveal">
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80" alt="Maldives" />
+      <div class="dest-overlay"></div>
+      <div class="dest-price">From PKR 3.5L</div>
+      <div class="dest-info">
+        <div class="dest-badge">🏝️ Beach Paradise</div>
+        <div class="dest-name">Maldives</div>
+        <div class="dest-meta"><span>⏱ 7 Nights</span><span>⭐ 4.9</span><span>✈️ Direct Flight</span></div>
+      </div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai" />
+      <div class="dest-overlay"></div>
+      <div class="dest-price">From PKR 1.8L</div>
+      <div class="dest-info">
+        <div class="dest-badge">🌆 City Luxury</div>
+        <div class="dest-name">Dubai, UAE</div>
+        <div class="dest-meta"><span>⏱ 5 Nights</span><span>⭐ 4.8</span></div>
+      </div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&q=80" alt="Turkey" />
+      <div class="dest-overlay"></div>
+      <div class="dest-price">From PKR 2.2L</div>
+      <div class="dest-info">
+        <div class="dest-badge">🕌 Cultural Gem</div>
+        <div class="dest-name">Istanbul, Turkey</div>
+        <div class="dest-meta"><span>⏱ 6 Nights</span><span>⭐ 4.7</span></div>
+      </div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1465778893808-9b3b7a63e76a?w=600&q=80" alt="Thailand" />
+      <div class="dest-overlay"></div>
+      <div class="dest-price">From PKR 1.5L</div>
+      <div class="dest-info">
+        <div class="dest-badge">🌴 Exotic Asia</div>
+        <div class="dest-name">Phuket, Thailand</div>
+        <div class="dest-meta"><span>⏱ 5 Nights</span><span>⭐ 4.8</span></div>
+      </div>
+    </div>
+    <div class="dest-card">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80" alt="Kashmir" />
+      <div class="dest-overlay"></div>
+      <div class="dest-price">From PKR 0.8L</div>
+      <div class="dest-info">
+        <div class="dest-badge">🏔️ Local Wonder</div>
+        <div class="dest-name">Kashmir Valley</div>
+        <div class="dest-meta"><span>⏱ 4 Nights</span><span>⭐ 4.9</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ PACKAGES ═══ -->
+<section class="packages" id="packages">
+  <div class="pkg-header reveal">
+    <div class="section-eyebrow">Our Packages</div>
+    <h2 class="section-title">Curated <em>Tour Packages</em></h2>
+    <p class="section-sub" style="margin:0 auto;">All-inclusive travel experiences designed for unforgettable memories.</p>
+  </div>
+  <div class="pkg-grid">
+    <div class="pkg-card reveal">
+      <div class="pkg-img"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=80" alt="Maldives Package" /></div>
+      <div class="pkg-body">
+        <div class="pkg-duration">7 Nights / 8 Days</div>
+        <div class="pkg-title">Maldives Luxury Escape</div>
+        <div class="pkg-desc">Stay in overwater villas with private pools. Snorkeling, sunset cruises & world-class dining included.</div>
+        <div class="pkg-features">
+          <div class="pkg-feat"><span>✈️</span> Flights</div>
+          <div class="pkg-feat"><span>🏨</span> 5-Star Hotel</div>
+          <div class="pkg-feat"><span>🍽️</span> All Meals</div>
+          <div class="pkg-feat"><span>🚤</span> Transfers</div>
+          <div class="pkg-feat"><span>🤿</span> Activities</div>
+        </div>
+        <div class="pkg-footer">
+          <div>
+            <div class="pkg-price-from">Starting from</div>
+            <div class="pkg-price-val">PKR 3.5L</div>
+            <div class="pkg-price-per">per person</div>
+          </div>
+          <a href="#contact" class="btn-sm">Book Now</a>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="pkg-card featured reveal" style="transition-delay:0.1s">
+      <div class="pkg-badge">⭐ Most Popular</div>
+      <div class="pkg-img"><img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=600&q=80" alt="Dubai Package" /></div>
+      <div class="pkg-body">
+        <div class="pkg-duration">5 Nights / 6 Days</div>
+        <div class="pkg-title">Dubai Gold Experience</div>
+        <div class="pkg-desc">Burj Khalifa, Desert Safari, Dubai Mall, and a dhow cruise on Dubai Creek — the full golden experience.</div>
+        <div class="pkg-features">
+          <div class="pkg-feat"><span>✈️</span> Flights</div>
+          <div class="pkg-feat"><span>🏨</span> 4-Star Hotel</div>
+          <div class="pkg-feat"><span>🌅</span> Desert Safari</div>
+          <div class="pkg-feat"><span>🚌</span> City Tours</div>
+          <div class="pkg-feat"><span>🎫</span> All Tickets</div>
+        </div>
+        <div class="pkg-footer">
+          <div>
+            <div class="pkg-price-from">Starting from</div>
+            <div class="pkg-price-val">PKR 1.8L</div>
+            <div class="pkg-price-per">per person</div>
+          </div>
+          <a href="#contact" class="btn-sm">Book Now</a>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="pkg-card reveal" style="transition-delay:0.2s">
+      <div class="pkg-img"><img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&q=80" alt="Turkey Package" /></div>
+      <div class="pkg-body">
+        <div class="pkg-duration">8 Nights / 9 Days</div>
+        <div class="pkg-title">Turkey Wonders Tour</div>
+        <div class="pkg-desc">Istanbul's Blue Mosque, Cappadocia balloon rides, Pamukkale's thermal pools — Turkey in full glory.</div>
+        <div class="pkg-features">
+          <div class="pkg-feat"><span>✈️</span> Flights</div>
+          <div class="pkg-feat"><span>🏨</span> 4-Star Hotels</div>
+          <div class="pkg-feat"><span>🎈</span> Balloon Ride</div>
+          <div class="pkg-feat"><span>🚌</span> Private Bus</div>
+          <div class="pkg-feat"><span>🗺️</span> Guide</div>
+        </div>
+        <div class="pkg-footer">
+          <div>
+            <div class="pkg-price-from">Starting from</div>
+            <div class="pkg-price-val">PKR 2.4L</div>
+            <div class="pkg-price-per">per person</div>
+          </div>
+          <a href="#contact" class="btn-sm">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ WHY CHOOSE US ═══ -->
+<section class="why" id="about">
+  <div class="why-grid">
+    <div class="why-visual reveal">
+      <div class="why-main-img">
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=700&q=80" alt="Travel Experience" />
+      </div>
+      <div class="why-float-card">
+        <div class="why-float-num">20+</div>
+        <div class="why-float-txt">Years of Excellence in Travel</div>
+      </div>
+      <div class="why-float-card2">
+        <div class="why-float-icon">🏆</div>
+        <div>
+          <div class="why-float-label">Award Winning</div>
+          <div class="why-float-val">Pakistan's Best Agency</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="section-eyebrow">Why Choose Us</div>
+      <h2 class="section-title">Your Journey,<br>Our <em>Passion</em></h2>
+      <p class="section-sub">With two decades of experience, Asad & Sons has become Pakistan's most trusted name in travel — from Hajj & Umrah to luxury vacations worldwide.</p>
+      <div class="why-features">
+        <div class="why-feat">
+          <div class="why-feat-icon">🛡️</div>
+          <div>
+            <div class="why-feat-title">IATA Certified & Licensed</div>
+            <div class="why-feat-desc">Fully licensed by Pakistan Tourism Development Corporation. Your bookings are safe, legal, and guaranteed.</div>
+          </div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon">💰</div>
+          <div>
+            <div class="why-feat-title">Best Price Guarantee</div>
+            <div class="why-feat-desc">Found a lower price? We'll match it. Our direct airline & hotel partnerships ensure the best deals always.</div>
+          </div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon">📞</div>
+          <div>
+            <div class="why-feat-title">24/7 Travel Support</div>
+            <div class="why-feat-desc">Day or night, our team is just a call away. Real humans, real help, wherever you are in the world.</div>
+          </div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon">✨</div>
+          <div>
+            <div class="why-feat-title">Tailor-Made Itineraries</div>
+            <div class="why-feat-desc">Every trip is crafted personally. No cookie-cutter packages — your dream vacation, your way.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ SERVICES ═══ -->
+<section class="services" id="services">
+  <div class="svc-header reveal">
+    <div class="section-eyebrow">What We Offer</div>
+    <h2 class="section-title">Our <em>Travel Services</em></h2>
+    <p class="section-sub" style="margin:0 auto;">Everything you need for a perfect journey — all under one roof.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal">
+      <div class="svc-icon">🕋</div>
+      <div class="svc-title">Hajj & Umrah</div>
+      <div class="svc-desc">Complete Hajj & Umrah packages with hotel, visa, transport, and guided tours to all holy sites. Group & individual plans available.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.1s">
+      <div class="svc-icon">✈️</div>
+      <div class="svc-title">Flight Booking</div>
+      <div class="svc-desc">Domestic and international flight tickets at lowest fares. All airlines including PIA, Emirates, Turkish Airlines and more.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.2s">
+      <div class="svc-icon">🏨</div>
+      <div class="svc-title">Hotel Reservations</div>
+      <div class="svc-desc">From budget stays to 5-star luxury resorts. Best rates guaranteed on 500,000+ hotels worldwide.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.3s">
+      <div class="svc-icon">📋</div>
+      <div class="svc-title">Visa Assistance</div>
+      <div class="svc-desc">Visa applications made simple. Tourist, business, transit visas for 80+ countries with high success rates.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.05s">
+      <div class="svc-icon">🚢</div>
+      <div class="svc-title">Cruise Packages</div>
+      <div class="svc-desc">Mediterranean, Caribbean, and Asian cruises. Luxury liners with all-inclusive dining and entertainment.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.15s">
+      <div class="svc-icon">🎒</div>
+      <div class="svc-title">Adventure Tours</div>
+      <div class="svc-desc">Trekking in Hunza, skiing in Murree, camping in Deosai — Pakistan's greatest adventures await.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.25s">
+      <div class="svc-icon">💍</div>
+      <div class="svc-title">Honeymoon Packages</div>
+      <div class="svc-desc">Romantic getaways crafted for newlyweds. Private dinners, couple spas, and unforgettable moments.</div>
+    </div>
+    <div class="svc-card reveal" style="transition-delay:0.35s">
+      <div class="svc-icon">👨‍👩‍👧‍👦</div>
+      <div class="svc-title">Family Vacations</div>
+      <div class="svc-desc">Child-friendly itineraries with theme parks, safe hotels, and activities the whole family will love.</div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ TESTIMONIALS ═══ -->
+<section class="testimonials">
+  <div class="testi-header reveal">
+    <div class="section-eyebrow">Client Reviews</div>
+    <h2 class="section-title">What Our <em>Travelers</em> Say</h2>
+    <p class="section-sub" style="margin:0 auto;">Real experiences from our valued customers across Pakistan and beyond.</p>
+  </div>
+  <div class="testi-track-wrap">
+    <div class="testi-track" id="testiTrack">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Asad & Sons made our Dubai trip absolutely magical. Everything was handled perfectly — from the flight to the desert safari. The team's professionalism is unmatched in Pakistan."</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmed" /></div>
+          <div>
+            <div class="testi-name">Ahmed Khan</div>
+            <div class="testi-trip">Dubai Family Trip</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"We went for our honeymoon to Maldives and it was beyond dreams! The overwater villa, the snorkeling — every detail was perfect. Asad & Sons turned our dream into reality."</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sara" /></div>
+          <div>
+            <div class="testi-name">Sara & Usman</div>
+            <div class="testi-trip">Maldives Honeymoon</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our Umrah package was exceptionally organized. Comfortable hotels near the Haram, reliable transport, and a knowledgeable guide. Truly a blessed experience. JazakAllah Khair!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Hafiz" /></div>
+          <div>
+            <div class="testi-name">Hafiz Abdullah</div>
+            <div class="testi-trip">Umrah Package 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Turkey tour was phenomenal! Cappadocia balloon ride at sunrise was the highlight of my life. Asad & Sons arranged everything flawlessly. Can't wait to book my next trip!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Nadia" /></div>
+          <div>
+            <div class="testi-name">Nadia Iqbal</div>
+            <div class="testi-trip">Turkey Group Tour</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"From visa processing to hotel check-in, everything was smooth. The 24/7 support gave us total peace of mind during our Thailand trip. Best travel agency in Lahore!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Bilal" /></div>
+          <div>
+            <div class="testi-name">Bilal Chaudhry</div>
+            <div class="testi-trip">Thailand Adventure</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="testi-controls">
+    <button class="testi-btn" id="testiPrev">←</button>
+    <button class="testi-btn" id="testiNext">→</button>
+  </div>
+</section>
+ 
+<!-- ═══ GALLERY ═══ -->
+<section class="gallery" id="gallery">
+  <div class="gallery-header reveal">
+    <div class="section-eyebrow">Our Gallery</div>
+    <h2 class="section-title">Moments That <em>Inspire</em></h2>
+    <p class="section-sub" style="margin:0 auto;">A glimpse of the beautiful destinations we take our travelers to.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gal-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Mountains" />
+      <div class="gal-overlay">🔍</div>
+    </div>
+    <div class="gal-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai" />
+      <div class="gal-overlay">🔍</div>
+    </div>
+    <div class="gal-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=80" alt="Beach" />
+      <div class="gal-overlay">🔍</div>
+    </div>
+    <div class="gal-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1465778893808-9b3b7a63e76a?w=600&q=80" alt="Temple" />
+      <div class="gal-overlay">🔍</div>
+    </div>
+    <div class="gal-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80" alt="Istanbul" />
+      <div class="gal-overlay">🔍</div>
+    </div>
+    <div class="gal-item" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80" alt="Travel" />
+      <div class="gal-overlay">🔍</div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ NEWSLETTER ═══ -->
+<section class="newsletter">
+  <div class="news-inner reveal">
+    <div class="news-copy">
+      <div class="section-eyebrow">Stay Updated</div>
+      <h3 class="section-title" style="font-size:1.8rem;margin:0">Get Exclusive <em>Travel Deals</em></h3>
+      <p style="color:var(--text-muted);font-size:0.88rem;margin-top:8px">Subscribe for early bird offers, seasonal packages & travel tips.</p>
+    </div>
+    <div class="news-form">
+      <input type="email" placeholder="Your email address" />
+      <button>Subscribe 🎉</button>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ CONTACT ═══ -->
+<section class="contact" id="contact">
+  <div class="reveal" style="margin-bottom:52px">
+    <div class="section-eyebrow">Get In Touch</div>
+    <h2 class="section-title">Ready to <em>Start</em> Your Journey?</h2>
+    <p class="section-sub">Our travel experts are ready to craft your perfect itinerary. Contact us today!</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-label">Office Address</div>
+          <div class="contact-val">Main Market, Gulberg III, Lahore, Pakistan</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-label">Call Us</div>
+          <div class="contact-val">+92 300 1234567</div>
+          <div class="contact-val">+92 42 1234567</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-val">info@asadsons-travel.pk</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <div class="contact-label">Working Hours</div>
+          <div class="contact-val">Mon – Sat: 9:00 AM – 7:00 PM</div>
+          <div class="contact-val">Sunday: 10:00 AM – 4:00 PM</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">💬</div>
+        <div>
+          <div class="contact-label">WhatsApp</div>
+          <div class="contact-val">+92 300 1234567</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form reveal" style="transition-delay:0.15s">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Muhammad Ali" />
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" placeholder="+92 300 000 0000" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="you@example.com" />
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Destination</label>
+          <select>
+            <option>Select Destination</option>
+            <option>Maldives</option>
+            <option>Dubai, UAE</option>
+            <option>Istanbul, Turkey</option>
+            <option>Phuket, Thailand</option>
+            <option>Saudi Arabia (Umrah)</option>
+            <option>Kashmir</option>
+            <option>Europe</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Travel Type</label>
+          <select>
+            <option>Select Type</option>
+            <option>Honeymoon</option>
+            <option>Family Vacation</option>
+            <option>Group Tour</option>
+            <option>Business Trip</option>
+            <option>Hajj / Umrah</option>
+            <option>Adventure Tour</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Message / Requirements</label>
+        <textarea placeholder="Tell us your travel dates, budget, number of travelers, and any special requirements..."></textarea>
+      </div>
+      <button class="form-submit" onclick="handleSubmit(this)">✈️ Send Enquiry</button>
+    </div>
+  </div>
+</section>
+ 
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:16px">
+        <div class="logo-icon">✈️</div>
+        <div class="logo-text">
+          Asad &amp; Sons<span>Travel Agency</span>
+        </div>
+      </div>
+      <p class="footer-desc">Pakistan's trusted travel partner since 2005. Crafting extraordinary journeys for thousands of happy travelers worldwide.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn">📘</a>
+        <a href="#" class="social-btn">📸</a>
+        <a href="#" class="social-btn">🐦</a>
+        <a href="#" class="social-btn">▶️</a>
+        <a href="#" class="social-btn">💼</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Tour Packages</a>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Our Services</div>
+      <div class="footer-links">
+        <a href="#services">Hajj & Umrah</a>
+        <a href="#services">Flight Booking</a>
+        <a href="#services">Hotel Reservations</a>
+        <a href="#services">Visa Services</a>
+        <a href="#services">Honeymoon Packages</a>
+        <a href="#services">Cruise Packages</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Popular Destinations</div>
+      <div class="footer-links">
+        <a href="#destinations">Maldives</a>
+        <a href="#destinations">Dubai, UAE</a>
+        <a href="#destinations">Istanbul, Turkey</a>
+        <a href="#destinations">Phuket, Thailand</a>
+        <a href="#destinations">Kashmir Valley</a>
+        <a href="#destinations">Paris, France</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2025 Asad &amp; Sons Travel Agency. All rights reserved.</div>
+    <div>Designed with ❤️ for Premium Travel Experiences</div>
+  </div>
+</footer>
+ 
+<!-- ═══ LIGHTBOX ═══ -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+  <img id="lightboxImg" src="" alt="" />
+</div>
+ 
+<!-- ═══ FLOATING BUTTONS ═══ -->
+<a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank" title="WhatsApp">💬</a>
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to Top">↑</button>
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
